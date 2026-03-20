@@ -1,0 +1,22 @@
+# TODO: 1. 链路丢包率 重新设计 2. 参数调整
+
+reward_weights:
+  throughput: 0    #  w1，吞吐量奖励权重
+  delay: 0         #  w2，时延奖励权重
+  load_balance: 0  #  w3，负载均衡奖励权重
+
+
+epsilon:
+  ucb_denominator: 1.0e-8    
+  load_balance_denominator: 1.0e-8  
+
+
+network:
+  packet_size_bit: 0      # 数据包大小，单位bit 
+  slot_duration_s: 0        # 时隙时长，单位秒 
+  light_speed_m_s: 3.0e8  # 光速，单位m/s
+
+link:
+  default_isl_capacity_bps: 0  # ISL默认最大容量
+  default_gsl_capacity_bps: 0     # GSL默认最大容量 
+  default_link_success_rate: 0        # 链路默认传输成功率  
